@@ -1,0 +1,3 @@
+# Blackboard Assistant optional PDF checks. Everything else uses the Python standard library.
+# Tested with Python 3.11.5 and pypdf 6.19.0 (2026-12).
+pypdf==6.19.0
