@@ -1,0 +1,4 @@
+interface:
+  display_name: "BB 助手"
+  short_description: "下载课件、核对最新公告与教师版本，检查提交包、PDF 和 Notebook"
+  default_prompt: "用 $bb-assistant 对照作业要求和最新公告检查我的提交包，列出缺项、依据和修改建议。"
