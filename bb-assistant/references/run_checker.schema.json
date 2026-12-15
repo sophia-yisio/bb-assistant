@@ -1,0 +1,85 @@
+{
+  "type": "object",
+  "properties": {
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "strength",
+          "check"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Stable obligation ID"
+          },
+          "strength": {
+            "type": "string",
+            "enum": [
+              "required",
+              "suggested",
+              "bonus"
+            ]
+          },
+          "applies_if": {
+            "type": "object",
+            "description": "Optional equality conditions on known scope keys, e.g. section. Omit for universal rules."
+          },
+          "check": {
+            "type": "object",
+            "required": [
+              "type",
+              "path"
+            ],
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "file_exists",
+                  "zip_entry"
+                ],
+                "description": "file_exists checks a separate file under workdir. zip_entry matches the exact path inside the ZIP."
+              },
+              "path": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Relative path to the required file or entry."
+              }
+            }
+          },
+          "evidence": {
+            "type": "object",
+            "properties": {
+              "source_id": {
+                "type": "string"
+              },
+              "quote": {
+                "type": "string"
+              },
+              "location": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "target": {
+      "type": "string"
+    },
+    "scope": {
+      "type": "object"
+    },
+    "workdir": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "rules",
+    "target"
+  ]
+}

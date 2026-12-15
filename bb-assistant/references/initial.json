@@ -1,0 +1,4 @@
+[
+  {"id":"report","revision":1,"strength":"required","check":{"type":"zip_entry","path":"report.pdf"},
+   "evidence":{"source_id":"brief","location":"section 2","quote":"Submit report.pdf at the ZIP root."}}
+]

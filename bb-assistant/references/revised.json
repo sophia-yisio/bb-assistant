@@ -1,0 +1,7 @@
+[
+  {"id":"report","revision":1,"strength":"required","check":{"type":"zip_entry","path":"report.pdf"},
+   "evidence":{"source_id":"brief","location":"section 2","quote":"Submit report.pdf at the ZIP root."}},
+  {"id":"predictions","revision":2,"strength":"required","applies_if":{"section":"B"},
+   "check":{"type":"zip_entry","path":"predictions.csv"},
+   "evidence":{"source_id":"notice-02","location":"paragraph 1","quote":"Section B must also include predictions.csv at the ZIP root."}}
+]
